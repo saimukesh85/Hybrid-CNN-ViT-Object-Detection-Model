@@ -1,0 +1,66 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+myenv/
+venv/
+.venv/
+env/
+ENV/
+pyvenv.cfg
+.python-version
+
+# Datasets and Archives
+archive/
+dataset/
+VOCdevkit/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# TensorFlow / Keras Model Saved States and Checkpoints
+*.tf/
+*.h5
+*.ckpt
+*.pb
+checkpoint
+detr_model.tf/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS metadata
+.DS_Store
+Thumbs.db

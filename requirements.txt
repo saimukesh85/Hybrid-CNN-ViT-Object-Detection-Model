@@ -1,0 +1,5 @@
+tensorflow>=2.8.0
+tensorflow-addons>=0.18.0
+numpy
+pillow
+pycocotools
